@@ -1,13 +1,13 @@
 package com.shpp.p2p.cs.akonopatskiy.assignment1;
 
-public class Assignment1Part3 extends MyKarel{
+public class Assignment1Part3 extends MyKarel {
 
     /**
      *
      * Рухатись вперед якщо нема перешкоди. Якщо є перешкода визначити напрям руху і повернути на північ.
      */
-    private void walk() throws Exception{
-        if (frontIsClear()){
+    private void walk() throws Exception {
+        if (frontIsClear()) {
             move();
         } else if (facingEast()) {
             turnLeftOnNorth();
